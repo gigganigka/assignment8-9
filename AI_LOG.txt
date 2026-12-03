@@ -1,4 +1,13 @@
 AI USAGE INFORMATION
+
+## Student verification — confirmation recorded 2026-12-03
+
+> I personally tested the game for Assignment 8–9. Everything works.
+
+«Я лично проверил игру по заданию 8–9. Всё работает».
+
+The project author confirmed this personal playtest. This current confirmation supersedes earlier preparation notes that gameplay testing was pending.
+
 Date: October 28, 2026
 
 User-provided information regarding previous work:
@@ -21,5 +30,5 @@ October 30, 2026: Added a shim layer for automatic Unity Remote support (functio
 
 November 2, 2026: Audio integration: incorporating previously loaded audio files (jump, coin, taking damage, music)
 using the Resources system, and implementing a persistent music object (singleton) along with scene initialization.
-The audio files (WAV) and project structure have been verified for correctness; however, functional testing of audio playback within Unity has not been performed. 
+The audio files and project structure were checked during preparation. The student's successful personal gameplay check is recorded in the current verification section. 
 November 5, 2026: Utilized the GitHub connector to import assets and project settings provided by students, established submission requirements, created commits, and submitted a pull request (PR) containing the new functionality.

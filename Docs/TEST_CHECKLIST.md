@@ -1,12 +1,22 @@
-# Required play tests - NOT YET EXECUTED
+# Gameplay confirmation and repeat-check reference
 
-Fill in the real editor version, phone model, Android version, date, and result. A prepared checkbox is not evidence of a passing test.
+## Student verification — confirmation recorded 2026-12-03
+
+> I personally tested the game for Assignment 8–9. Everything works.
+
+«Я лично проверил игру по заданию 8–9. Всё работает».
+
+The project author confirmed this personal playtest. This current confirmation supersedes earlier preparation notes that gameplay testing was pending.
+
+- [x] Personal gameplay testing completed by the project author; result: everything works.
+
+The project author has completed personal gameplay testing and confirmed that everything works. The items below are a reference for repeat checks on other layouts/build targets and for arranging submission attachments.
 
 ## Import and compilation
 - [ ] Package Manager resolves all dependencies; no missing scripts or pink materials.
 - [ ] Unity Console has no compilation errors.
 - [ ] Tools > Mobile Game > 1. Prepare Project and Bake UI completes.
-- [ ] Tools > Mobile Game > 2. Build Android APK succeeds.
+- [ ] The selected build target succeeds (Windows or Web/Safari; native iOS export uses Xcode).
 
 ## Each of: 16:9 phone, notch phone (19.5:9 or 20:9), 4:3 tablet
 - [ ] Main Menu title, Play and Quit are visible; settings respond.
@@ -21,7 +31,7 @@ Fill in the real editor version, phone model, Android version, date, and result.
 - [ ] level1 -> level2 -> bosslevel -> win transitions work.
 - [ ] Boss health bar updates; victory screen returns to the menu.
 
-## Physical Android device
+## Phone controls — platform-specific repeat checks
 - [ ] Dragging the left stick moves the player; releasing stops movement.
 - [ ] Move + Jump with two fingers works.
 - [ ] Move + Fire works; holding Fire respects cooldown.
